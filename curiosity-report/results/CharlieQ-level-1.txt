@@ -1,0 +1,30 @@
+Started validating: /Users/charlesclarke/Library/Audio/Plug-Ins/Components/Charlie-Q.component
+Random seed: 0x2a
+Validation started
+Strictness level: 1
+-----------------------------------------------------------------
+Starting tests in: pluginval / Scan for plugins located in: /Users/charlesclarke/Library/Audio/Plug-Ins/Components/Charlie-Q.component...
+JUCE v8.0.8
+JUCE Assertion failure in juce_AudioProcessor.cpp:451
+Num plugins found: 1
+
+Testing plugin: AudioUnit-CharlieQ-e6c20f96-7871606c
+Charles Clarke: CharlieQ v0.1.0
+Completed tests in pluginval / Scan for plugins located in: /Users/charlesclarke/Library/Audio/Plug-Ins/Components/Charlie-Q.component
+-----------------------------------------------------------------
+Starting tests in: pluginval / Open plugin (cold)...
+Completed tests in pluginval / Open plugin (cold)
+-----------------------------------------------------------------
+Starting tests in: pluginval / Open plugin (warm)...
+Running tests 1 times
+Completed tests in pluginval / Open plugin (warm)
+-----------------------------------------------------------------
+Starting tests in: pluginval / Plugin info...
+
+Plugin name: CharlieQ
+Alternative names: CharlieQ
+SupportsDoublePrecision: no
+Reported latency: 0
+Reported taillength: 0
+Completed tests in pluginval / Plugin info
+SUCCESS

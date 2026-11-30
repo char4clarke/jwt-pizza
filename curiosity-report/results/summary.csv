@@ -1,0 +1,7 @@
+Plugin,Level,ExitCode,Seconds,TestGroups,Assertions,Warnings
+CharlieQ,1,0,1,4,1,0
+CharlieQ,5,0,4,19,88,1
+CharlieQ,10,0,16,25,669,1
+OTT,1,0,2,4,0,0
+OTT,5,9,4,12,0,0
+OTT,10,9,14,14,0,0

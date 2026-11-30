@@ -1,0 +1,28 @@
+Started validating: /Library/Audio/Plug-Ins/VST3/OTT.vst3
+Random seed: 0x2a
+Validation started
+Strictness level: 1
+-----------------------------------------------------------------
+Starting tests in: pluginval / Scan for plugins located in: /Library/Audio/Plug-Ins/VST3/OTT.vst3...
+Num plugins found: 1
+
+Testing plugin: VST3-OTT-5a64cd4a-7c12157
+Xfer Records: OTT v1,3,7,0
+Completed tests in pluginval / Scan for plugins located in: /Library/Audio/Plug-Ins/VST3/OTT.vst3
+-----------------------------------------------------------------
+Starting tests in: pluginval / Open plugin (cold)...
+Completed tests in pluginval / Open plugin (cold)
+-----------------------------------------------------------------
+Starting tests in: pluginval / Open plugin (warm)...
+Running tests 1 times
+Completed tests in pluginval / Open plugin (warm)
+-----------------------------------------------------------------
+Starting tests in: pluginval / Plugin info...
+
+Plugin name: OTT
+Alternative names: OTT
+SupportsDoublePrecision: no
+Reported latency: 0
+Reported taillength: 2.26757e-05
+Completed tests in pluginval / Plugin info
+SUCCESS
